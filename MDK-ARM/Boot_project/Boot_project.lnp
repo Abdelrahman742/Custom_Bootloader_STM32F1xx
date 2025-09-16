@@ -1,0 +1,27 @@
+--cpu Cortex-M3
+"boot_project\startup_stm32f103xb.o"
+"boot_project\main.o"
+"boot_project\gpio.o"
+"boot_project\crc.o"
+"boot_project\usart.o"
+"boot_project\stm32f1xx_it.o"
+"boot_project\stm32f1xx_hal_msp.o"
+"boot_project\stm32f1xx_hal_gpio_ex.o"
+"boot_project\stm32f1xx_hal_crc.o"
+"boot_project\stm32f1xx_hal.o"
+"boot_project\stm32f1xx_hal_rcc.o"
+"boot_project\stm32f1xx_hal_rcc_ex.o"
+"boot_project\stm32f1xx_hal_gpio.o"
+"boot_project\stm32f1xx_hal_dma.o"
+"boot_project\stm32f1xx_hal_cortex.o"
+"boot_project\stm32f1xx_hal_pwr.o"
+"boot_project\stm32f1xx_hal_flash.o"
+"boot_project\stm32f1xx_hal_flash_ex.o"
+"boot_project\stm32f1xx_hal_exti.o"
+"boot_project\stm32f1xx_hal_uart.o"
+"boot_project\system_stm32f1xx.o"
+"boot_project\bootloader.o"
+--strict --scatter "Boot_project\Boot_project.sct"
+--summary_stderr --info summarysizes --map --load_addr_map_info --xref --callgraph --symbols
+--info sizes --info totals --info unused --info veneers
+--list "Boot_project.map" -o Boot_project\Boot_project.axf
